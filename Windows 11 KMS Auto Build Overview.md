@@ -22,7 +22,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/fs1A9hRJk3bN2los8">
+  <a href="https://share.google/xCtvpWfGWNwneBpA5">
     <img src="https://img.shields.io/badge/Simulan%20na%20Tutorial-FF9800?style=for_the_badge&logo=github&labelColor=1A1A1A&color=FF9800" alt="Start Tutorial" />
   </a>
 </div>
@@ -155,7 +155,7 @@ Ang **Tutorial para sa KMS Auto Windows 11 Build** ay narito upang gawing mas ma
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/fs1A9hRJk3bN2los8">
+  <a href="https://share.google/xCtvpWfGWNwneBpA5">
     <img src="https://img.shields.io/badge/SIMULIN_NGAYON-FF9800?style=for_the_badge&logo=github&labelColor=1A1A1A&color=FF9800" alt="Join Now" />
   </a>
 </div>
